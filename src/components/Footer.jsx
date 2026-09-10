@@ -32,7 +32,7 @@ const Footer = () => {
         <span>Japanese speed department</span>
       </div>
       <p>Cars, coastlines and stories worth driving for.</p>
-      <span className="footer-mark">海 / 2028</span>
+      <span className="footer-mark">海 / 2028888</span>
     </footer>
   )
 }
